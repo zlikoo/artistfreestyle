@@ -61,7 +61,7 @@
       font-family: 'Cormorant Garamond', Georgia, serif;
     }
     .label-eyebrow {
-      font-size: 0.7rem;
+      font-size: 0.75rem;
       letter-spacing: 0.18em;
       text-transform: uppercase;
       font-weight: 500;
@@ -188,6 +188,12 @@
       opacity: 0; transition: opacity 0.35s ease;
     }
     .cat-card:hover .cat-overlay { opacity: 1; }
+
+    /* ── Image hover zoom (CSS-only, no inline JS) ── */
+    .hover-zoom img { transition: transform 0.8s ease; }
+    .hover-zoom:hover img { transform: scale(1.04); }
+    .artwork-cell img { transition: transform 0.65s ease; }
+    .artwork-cell:hover img { transform: scale(1.06); }
 
     /* ── Hover underline ── */
     .hover-ul { position: relative; display: inline-block; }
@@ -431,12 +437,10 @@
     <div id="story-grid">
 
       <!-- Image -->
-      <div class="reveal" style="width:100%;aspect-ratio:3/4;overflow:hidden;border-radius:3px;">
+      <div class="reveal hover-zoom" style="width:100%;aspect-ratio:3/4;overflow:hidden;border-radius:3px;">
         <img src="https://images.unsplash.com/photo-1543157145-f78c636d023d?w=700&h=950&fit=crop&q=85&auto=format"
              alt="Ela und Jürgen beim Malen im Atelier" loading="lazy"
-             style="width:100%;height:100%;object-fit:cover;display:block;transition:transform 0.8s ease;"
-             onmouseover="this.style.transform='scale(1.04)'"
-             onmouseout="this.style.transform='scale(1)'"
+             style="width:100%;height:100%;object-fit:cover;display:block;"
              onerror="this.src='https://picsum.photos/seed/af-studio/700/950'">
       </div>
 
@@ -474,36 +478,28 @@
       </div>
 
       <div id="artworks-grid">
-        <div style="overflow:hidden;aspect-ratio:1/1;background:#fff;" class="reveal">
+        <div class="reveal artwork-cell" style="aspect-ratio:1/1;background:#fff;">
           <img src="https://images.unsplash.com/photo-1541961017774-22349e4a1262?w=500&h=500&fit=crop&q=85&auto=format"
                alt="Kunstwerk — Acryl auf Leinwand" loading="lazy"
-               style="width:100%;height:100%;object-fit:cover;display:block;transition:transform 0.65s ease;"
-               onmouseover="this.style.transform='scale(1.06)'"
-               onmouseout="this.style.transform='scale(1)'"
+               style="width:100%;height:100%;object-fit:cover;display:block;"
                onerror="this.src='https://picsum.photos/seed/af-art1/500/500'">
         </div>
-        <div style="overflow:hidden;aspect-ratio:1/1;background:#fff;" class="reveal" style="transition-delay:0.07s;">
+        <div class="reveal artwork-cell" style="aspect-ratio:1/1;background:#fff;">
           <img src="https://images.unsplash.com/photo-1547826039-bdbebb989f68?w=500&h=500&fit=crop&q=85&auto=format"
                alt="Kunstwerk — Aquarell auf Leinwand" loading="lazy"
-               style="width:100%;height:100%;object-fit:cover;display:block;transition:transform 0.65s ease;"
-               onmouseover="this.style.transform='scale(1.06)'"
-               onmouseout="this.style.transform='scale(1)'"
+               style="width:100%;height:100%;object-fit:cover;display:block;"
                onerror="this.src='https://picsum.photos/seed/af-art2/500/500'">
         </div>
-        <div style="overflow:hidden;aspect-ratio:1/1;background:#fff;" class="reveal">
+        <div class="reveal artwork-cell" style="aspect-ratio:1/1;background:#fff;">
           <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=500&h=500&fit=crop&q=85&auto=format"
                alt="Kunstwerk — Abstract" loading="lazy"
-               style="width:100%;height:100%;object-fit:cover;display:block;transition:transform 0.65s ease;"
-               onmouseover="this.style.transform='scale(1.06)'"
-               onmouseout="this.style.transform='scale(1)'"
+               style="width:100%;height:100%;object-fit:cover;display:block;"
                onerror="this.src='https://picsum.photos/seed/af-art3/500/500'">
         </div>
-        <div style="overflow:hidden;aspect-ratio:1/1;background:#fff;" class="reveal">
+        <div class="reveal artwork-cell" style="aspect-ratio:1/1;background:#fff;">
           <img src="https://images.unsplash.com/photo-1578301978693-85fa9c0320b9?w=500&h=500&fit=crop&q=85&auto=format"
                alt="Kunstwerk — Farbkombination" loading="lazy"
-               style="width:100%;height:100%;object-fit:cover;display:block;transition:transform 0.65s ease;"
-               onmouseover="this.style.transform='scale(1.06)'"
-               onmouseout="this.style.transform='scale(1)'"
+               style="width:100%;height:100%;object-fit:cover;display:block;"
                onerror="this.src='https://picsum.photos/seed/af-art4/500/500'">
         </div>
       </div>
