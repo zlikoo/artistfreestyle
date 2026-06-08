@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Taschen — artistfreestyle | Kunstmode aus London</title>
+  <meta name="description" content="Kunstmode-Taschen von artistfreestyle. Einzigartige Designs mit Original-Kunstwerken von Ela & Jürgen, gefertigt in London.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400;1,600&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = { theme: { extend: { colors: { ink:'#0D0D0D', mid:'#6B6B6B', subtle:'#F4F4F4', edge:'#E8E8E8', accent:'#E8320A' }, fontFamily: { display:['Cormorant Garamond','Georgia','serif'], sans:['DM Sans','system-ui','sans-serif'] } } } }
+  </script>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { background: #fff; color: #0D0D0D; font-family: 'DM Sans', system-ui, sans-serif; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+    .font-display { font-family: 'Cormorant Garamond', Georgia, serif; }
+    .page-title { font-size: clamp(4rem, 11vw, 9rem); line-height: 0.88; letter-spacing: -0.03em; font-family: 'Cormorant Garamond', Georgia, serif; }
+    .section-title { font-size: clamp(2.4rem, 5.5vw, 4rem); line-height: 0.92; letter-spacing: -0.02em; font-family: 'Cormorant Garamond', Georgia, serif; }
+    .label-eyebrow { font-size: 0.7rem; letter-spacing: 0.18em; text-transform: uppercase; font-weight: 500; color: #6B6B6B; }
+    .reveal { opacity: 0; transform: translateY(28px); transition: opacity 0.65s ease, transform 0.65s ease; }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+    .nav-pill { background: rgba(255,255,255,0.78); backdrop-filter: blur(24px) saturate(180%); -webkit-backdrop-filter: blur(24px) saturate(180%); border: 1px solid rgba(0,0,0,0.07); box-shadow: 0 4px 28px rgba(0,0,0,0.07); transition: padding 0.4s ease, background 0.4s ease, box-shadow 0.4s ease; }
+    .nav-link { color: #6B6B6B; text-decoration: none; white-space: nowrap; padding: 0.4rem 0.85rem; border-radius: 9999px; font-size: 0.85rem; transition: color 0.22s ease, background 0.22s ease; }
+    .nav-link:hover { color: #0D0D0D; background: rgba(0,0,0,0.05); }
+    .nav-link-active { color: #E8320A !important; font-weight: 600; }
+    .btn-accent { display: inline-flex; align-items: center; justify-content: center; background: #E8320A; color: #fff !important; font-weight: 600; border-radius: 9999px; white-space: nowrap; cursor: pointer; border: none; text-decoration: none !important; font-family: 'DM Sans', system-ui, sans-serif; letter-spacing: 0.02em; box-shadow: 0 2px 16px rgba(232,50,10,0.28); transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease; }
+    .btn-accent:hover { background: #C42A07; transform: translateY(-1.5px); box-shadow: 0 6px 24px rgba(232,50,10,0.42); }
+    .btn-accent:active { transform: translateY(0.5px); }
+    .nav-cta-desktop { display: none; }
+    #mobile-menu { position: fixed; inset: 0; z-index: 49; background: #fff; display: flex; flex-direction: column; justify-content: center; padding: 5rem 2.5rem 3rem; opacity: 0; pointer-events: none; transition: opacity 0.35s ease, transform 0.35s ease; transform: translateY(-8px); }
+    #mobile-menu.open { opacity: 1; pointer-events: auto; transform: translateY(0); }
+    @media (min-width: 768px) { .nav-cta-desktop { display: inline-flex !important; } #menu-toggle { display: none !important; } #mobile-menu { display: none !important; } }
+    .mob-link { display: flex; align-items: baseline; gap: 1rem; color: #0D0D0D; text-decoration: none; font-family: 'Cormorant Garamond', Georgia, serif; font-size: clamp(2.4rem, 9.5vw, 3.8rem); font-weight: 600; line-height: 1; padding: 0.75rem 0; border-bottom: 1px solid #E8E8E8; transition: color 0.2s ease; }
+    .mob-link .num { font-size: 0.7rem; color: #E8320A; font-family: 'DM Sans', sans-serif; font-weight: 700; letter-spacing: 0.18em; flex-shrink: 0; align-self: center; }
+    .mob-link:hover { color: #E8320A; }
+    .product-card { position: relative; overflow: hidden; background: #F4F4F4; }
+    .product-card .card-img { width: 100%; aspect-ratio: 3/4; overflow: hidden; }
+    .product-card .card-img img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.6s ease; filter: saturate(1.05); }
+    .product-card:hover .card-img img { transform: scale(1.06); }
+    .product-card .card-overlay { position: absolute; inset: 0; background: rgba(13,13,13,0.78); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 1.25rem; opacity: 0; transition: opacity 0.32s ease; padding: 1.5rem; }
+    .product-card:hover .card-overlay { opacity: 1; }
+    .hover-ul { position: relative; display: inline-block; }
+    .hover-ul::after { content: ''; position: absolute; bottom: -2px; left: 0; width: 0; height: 1px; background: #E8320A; transition: width 0.3s ease; }
+    .hover-ul:hover::after { width: 100%; }
+    #product-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; background: #E8E8E8; }
+    @media (max-width: 1024px) { #product-grid { grid-template-columns: repeat(3, 1fr); } }
+    @media (max-width: 640px) { #product-grid { grid-template-columns: repeat(2, 1fr); } }
+    a:focus-visible, button:focus-visible { outline: 2px solid #E8320A; outline-offset: 3px; border-radius: 4px; }
+    @media (prefers-reduced-motion: reduce) { .reveal { opacity: 1; transform: none; transition: none; } .product-card .card-img img, .product-card .card-overlay, .btn-accent { transition: none; } }
+  </style>
+</head>
+<body>
+
+  <!-- ═══ NAV ═══ -->
+  <nav aria-label="Hauptnavigation" style="position:fixed;top:16px;left:50%;transform:translateX(-50%);z-index:50;width:calc(100% - 32px);max-width:980px;">
+    <div class="nav-pill rounded-full flex items-center justify-between gap-3" id="nav-pill" style="padding:1.1rem 1.25rem 1.1rem 1.75rem;">
+      <a href="index.html" style="font-family:'Cormorant Garamond',Georgia,serif;font-size:1.15rem;font-weight:600;text-decoration:none;letter-spacing:-0.02em;color:#0D0D0D;flex-shrink:0;">artist<span style="color:#E8320A;">freestyle</span></a>
+      <div class="hidden md:flex items-center" style="gap:0.2rem;">
+        <a href="muetzen.html" class="nav-link">Mützen</a>
+        <a href="taschen.html" class="nav-link nav-link-active">Taschen</a>
+        <a href="caps.html"    class="nav-link">Caps</a>
+        <a href="about.html"   class="nav-link">Über uns</a>
+      </div>
+      <div style="display:flex;align-items:center;gap:0.75rem;">
+        <a href="https://www.artistfreestyle-hats-bags-caps.com/" target="_blank" rel="noopener noreferrer" class="btn-accent nav-cta-desktop" style="padding:0.52rem 1.25rem;font-size:0.8rem;">Shop besuchen</a>
+        <button id="menu-toggle" onclick="toggleMenu()" aria-label="Menü öffnen" style="background:none;border:none;color:#0D0D0D;cursor:pointer;padding:0.25rem;display:flex;align-items:center;justify-content:center;">
+          <svg id="icon-open" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"><line x1="3" y1="7" x2="21" y2="7"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="17" x2="21" y2="17"/></svg>
+          <svg id="icon-close" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" style="display:none"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <div id="mobile-menu" aria-hidden="true">
+    <a href="muetzen.html" class="mob-link" onclick="closeMenu()"><span class="num">01</span>Mützen</a>
+    <a href="taschen.html" class="mob-link" onclick="closeMenu()"><span class="num">02</span>Taschen</a>
+    <a href="caps.html"    class="mob-link" onclick="closeMenu()"><span class="num">03</span>Caps</a>
+    <a href="about.html"   class="mob-link" onclick="closeMenu()"><span class="num">04</span>Über uns</a>
+    <a href="impressum.html" class="mob-link" onclick="closeMenu()"><span class="num">05</span>Impressum</a>
+    <div style="margin-top:2.5rem;"><a href="https://www.artistfreestyle-hats-bags-caps.com/" target="_blank" rel="noopener noreferrer" class="btn-accent" style="padding:1rem 2.5rem;font-size:1rem;">Shop besuchen</a></div>
+  </div>
+
+
+  <!-- ═══ PAGE HEADER ═══ -->
+  <header style="padding:9rem 1.5rem 5rem;max-width:1320px;margin:0 auto;border-bottom:1px solid #E8E8E8;">
+    <div style="display:flex;align-items:flex-end;justify-content:space-between;flex-wrap:wrap;gap:2rem;">
+      <div>
+        <p class="label-eyebrow" style="margin-bottom:1.25rem;">Kollektion 02</p>
+        <h1 class="page-title" style="font-weight:300;">Taschen</h1>
+        <p style="margin-top:1.5rem;max-width:480px;font-size:1rem;line-height:1.7;color:#6B6B6B;">
+          Jede Tasche trägt ein Original-Kunstwerk von Ela &amp; Jürgen. Aus hochwertigem Material, gefertigt in London — für den Alltag und besondere Anlässe.
+        </p>
+      </div>
+      <a href="https://www.artistfreestyle-hats-bags-caps.com/" target="_blank" rel="noopener noreferrer" class="btn-accent" style="padding:0.95rem 2.1rem;font-size:0.9rem;flex-shrink:0;">Im Shop kaufen →</a>
+    </div>
+  </header>
+
+
+  <!-- ═══ PRODUCT GRID ═══ -->
+  <section style="max-width:1320px;margin:0 auto;">
+    <div id="product-grid">
+
+      <a href="https://www.artistfreestyle-hats-bags-caps.com/" target="_blank" rel="noopener noreferrer" class="product-card">
+        <div class="card-img"><img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=500&h=667&fit=crop&q=85&auto=format" alt="Tasche — Herbstwald" loading="lazy" onerror="this.src='https://picsum.photos/seed/tas1/500/667'"></div>
+        <div class="card-overlay"><p class="font-display" style="font-size:1.5rem;font-weight:600;color:#fff;text-align:center;line-height:1.1;">Herbstwald</p><span class="btn-accent" style="padding:0.65rem 1.5rem;font-size:0.82rem;">Im Shop ansehen →</span></div>
+        <div style="padding:1rem 1.1rem;background:#fff;"><p class="font-display" style="font-size:1.05rem;font-weight:600;margin-bottom:0.2rem;">Herbstwald</p><p style="font-size:0.8rem;color:#6B6B6B;">Acryl-Kunstdruck · London</p></div>
+      </a>
+
+      <a href="https://www.artistfreestyle-hats-bags-caps.com/" target="_blank" rel="noopener noreferrer" class="product-card">
+        <div class="card-img"><img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=500&h=667&fit=crop&q=85&auto=format" alt="Tasche — Frühlingsregen" loading="lazy" onerror="this.src='https://picsum.photos/seed/tas2/500/667'"></div>
+        <div class="card-overlay"><p class="font-display" style="font-size:1.5rem;font-weight:600;color:#fff;text-align:center;line-height:1.1;">Frühlingsregen</p><span class="btn-accent" style="padding:0.65rem 1.5rem;font-size:0.82rem;">Im Shop ansehen →</span></div>
+        <div style="padding:1rem 1.1rem;background:#fff;"><p class="font-display" style="font-size:1.05rem;font-weight:600;margin-bottom:0.2rem;">Frühlingsregen</p><p style="font-size:0.8rem;color:#6B6B6B;">Aquarell-Kunstdruck · London</p></div>
+      </a>
+
+      <a href="https://www.artistfreestyle-hats-bags-caps.com/" target="_blank" rel="noopener noreferrer" class="product-card">
+        <div class="card-img"><img src="https://images.unsplash.com/photo-1566150905458-1bf1fc113f0d?w=500&h=667&fit=crop&q=85&auto=format" alt="Tasche — Sonnenuntergang" loading="lazy" onerror="this.src='https://picsum.photos/seed/tas3/500/667'"></div>
+        <div class="card-overlay"><p class="font-display" style="font-size:1.5rem;font-weight:600;color:#fff;text-align:center;line-height:1.1;">Sonnenuntergang</p><span class="btn-accent" style="padding:0.65rem 1.5rem;font-size:0.82rem;">Im Shop ansehen →</span></div>
+        <div style="padding:1rem 1.1rem;background:#fff;"><p class="font-display" style="font-size:1.05rem;font-weight:600;margin-bottom:0.2rem;">Sonnenuntergang</p><p style="font-size:0.8rem;color:#6B6B6B;">Acryl-Kunstdruck · London</p></div>
+      </a>
+
+      <a href="https://www.artistfreestyle-hats-bags-caps.com/" target="_blank" rel="noopener noreferrer" class="product-card">
+        <div class="card-img"><img src="https://images.unsplash.com/photo-1601924994987-69e26d50dc26?w=500&h=667&fit=crop&q=85&auto=format" alt="Tasche — Meeresblick" loading="lazy" onerror="this.src='https://picsum.photos/seed/tas4/500/667'"></div>
+        <div class="card-overlay"><p class="font-display" style="font-size:1.5rem;font-weight:600;color:#fff;text-align:center;line-height:1.1;">Meeresblick</p><span class="btn-accent" style="padding:0.65rem 1.5rem;font-size:0.82rem;">Im Shop ansehen →</span></div>
+        <div style="padding:1rem 1.1rem;background:#fff;"><p class="font-display" style="font-size:1.05rem;font-weight:600;margin-bottom:0.2rem;">Meeresblick</p><p style="font-size:0.8rem;color:#6B6B6B;">Aquarell-Kunstdruck · London</p></div>
+      </a>
+
+      <a href="https://www.artistfreestyle-hats-bags-caps.com/" target="_blank" rel="noopener noreferrer" class="product-card">
+        <div class="card-img"><img src="https://images.unsplash.com/photo-1519568470290-c0572686e1d7?w=500&h=667&fit=crop&q=85&auto=format" alt="Tasche — Rosenfeuer" loading="lazy" onerror="this.src='https://picsum.photos/seed/tas5/500/667'"></div>
+        <div class="card-overlay"><p class="font-display" style="font-size:1.5rem;font-weight:600;color:#fff;text-align:center;line-height:1.1;">Rosenfeuer</p><span class="btn-accent" style="padding:0.65rem 1.5rem;font-size:0.82rem;">Im Shop ansehen →</span></div>
+        <div style="padding:1rem 1.1rem;background:#fff;"><p class="font-display" style="font-size:1.05rem;font-weight:600;margin-bottom:0.2rem;">Rosenfeuer</p><p style="font-size:0.8rem;color:#6B6B6B;">Acryl-Kunstdruck · London</p></div>
+      </a>
+
+      <a href="https://www.artistfreestyle-hats-bags-caps.com/" target="_blank" rel="noopener noreferrer" class="product-card">
+        <div class="card-img"><img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=500&h=667&fit=crop&q=85&auto=format" alt="Tasche — Wüstenwind" loading="lazy" onerror="this.src='https://picsum.photos/seed/tas6/500/667'"></div>
+        <div class="card-overlay"><p class="font-display" style="font-size:1.5rem;font-weight:600;color:#fff;text-align:center;line-height:1.1;">Wüstenwind</p><span class="btn-accent" style="padding:0.65rem 1.5rem;font-size:0.82rem;">Im Shop ansehen →</span></div>
+        <div style="padding:1rem 1.1rem;background:#fff;"><p class="font-display" style="font-size:1.05rem;font-weight:600;margin-bottom:0.2rem;">Wüstenwind</p><p style="font-size:0.8rem;color:#6B6B6B;">Aquarell-Kunstdruck · London</p></div>
+      </a>
+
+      <a href="https://www.artistfreestyle-hats-bags-caps.com/" target="_blank" rel="noopener noreferrer" class="product-card">
+        <div class="card-img"><img src="https://images.unsplash.com/photo-1473188588951-666fce8e7c68?w=500&h=667&fit=crop&q=85&auto=format" alt="Tasche — Traumgarten" loading="lazy" onerror="this.src='https://picsum.photos/seed/tas7/500/667'"></div>
+        <div class="card-overlay"><p class="font-display" style="font-size:1.5rem;font-weight:600;color:#fff;text-align:center;line-height:1.1;">Traumgarten</p><span class="btn-accent" style="padding:0.65rem 1.5rem;font-size:0.82rem;">Im Shop ansehen →</span></div>
+        <div style="padding:1rem 1.1rem;background:#fff;"><p class="font-display" style="font-size:1.05rem;font-weight:600;margin-bottom:0.2rem;">Traumgarten</p><p style="font-size:0.8rem;color:#6B6B6B;">Acryl-Kunstdruck · London</p></div>
+      </a>
+
+      <a href="https://www.artistfreestyle-hats-bags-caps.com/" target="_blank" rel="noopener noreferrer" class="product-card">
+        <div class="card-img"><img src="https://images.unsplash.com/photo-1524498577675-0dcc5f761ad3?w=500&h=667&fit=crop&q=85&auto=format" alt="Tasche — Wildblume" loading="lazy" onerror="this.src='https://picsum.photos/seed/tas8/500/667'"></div>
+        <div class="card-overlay"><p class="font-display" style="font-size:1.5rem;font-weight:600;color:#fff;text-align:center;line-height:1.1;">Wildblume</p><span class="btn-accent" style="padding:0.65rem 1.5rem;font-size:0.82rem;">Im Shop ansehen →</span></div>
+        <div style="padding:1rem 1.1rem;background:#fff;"><p class="font-display" style="font-size:1.05rem;font-weight:600;margin-bottom:0.2rem;">Wildblume</p><p style="font-size:0.8rem;color:#6B6B6B;">Aquarell-Kunstdruck · London</p></div>
+      </a>
+
+    </div>
+  </section>
+
+
+  <!-- ═══ INFO BAND ═══ -->
+  <section style="padding:4rem 1.5rem;border-top:1px solid #E8E8E8;border-bottom:1px solid #E8E8E8;background:#F4F4F4;">
+    <div style="max-width:1320px;margin:0 auto;display:grid;grid-template-columns:repeat(3,1fr);gap:2rem;text-align:center;" id="info-grid">
+      <div class="reveal"><p style="font-size:1.75rem;font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;margin-bottom:0.5rem;">London</p><p style="font-size:0.85rem;color:#6B6B6B;line-height:1.6;">Premiumfertigung beim besten Hersteller Europas — höchste Qualität garantiert.</p></div>
+      <div class="reveal"><p style="font-size:1.75rem;font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;margin-bottom:0.5rem;">Einzigartig</p><p style="font-size:0.85rem;color:#6B6B6B;line-height:1.6;">Jedes Design basiert auf einem Original-Kunstwerk von Ela &amp; Jürgen.</p></div>
+      <div class="reveal"><p style="font-size:1.75rem;font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;margin-bottom:0.5rem;">Direkt</p><p style="font-size:0.85rem;color:#6B6B6B;line-height:1.6;">Produktion auf Bestellung — direkt zu dir geliefert, ohne Zwischenhändler.</p></div>
+    </div>
+  </section>
+
+
+  <!-- ═══ SHOP CTA ═══ -->
+  <section style="background:#0D0D0D;color:#fff;padding:8rem 1.5rem;text-align:center;">
+    <div style="max-width:680px;margin:0 auto;">
+      <p class="label-eyebrow reveal" style="color:rgba(255,255,255,0.35);margin-bottom:1.5rem;">Alle Taschen</p>
+      <h2 class="section-title reveal" style="font-weight:300;color:#fff;margin-bottom:2.5rem;">Jetzt im Shop<br><em style="font-style:italic;">entdecken.</em></h2>
+      <a href="https://www.artistfreestyle-hats-bags-caps.com/" target="_blank" rel="noopener noreferrer" class="btn-accent reveal" style="padding:1.1rem 2.75rem;font-size:1rem;">Shop besuchen →</a>
+    </div>
+  </section>
+
+
+  <!-- ═══ FOOTER ═══ -->
+  <footer style="padding:3rem 1.5rem;border-top:1px solid #E8E8E8;">
+    <div style="max-width:1320px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1.5rem;">
+      <a href="index.html" style="font-family:'Cormorant Garamond',Georgia,serif;font-size:1.1rem;font-weight:600;text-decoration:none;color:#0D0D0D;letter-spacing:-0.02em;">artist<span style="color:#E8320A;">freestyle</span></a>
+      <div style="display:flex;gap:2rem;align-items:center;flex-wrap:wrap;">
+        <a href="https://www.instagram.com/artist.freestyle/" target="_blank" rel="noopener noreferrer" class="hover-ul" style="color:#6B6B6B;font-size:0.85rem;text-decoration:none;">@artist.freestyle</a>
+        <a href="https://www.artistfreestyle-hats-bags-caps.com/" target="_blank" rel="noopener noreferrer" class="hover-ul" style="color:#E8320A;font-size:0.85rem;text-decoration:none;font-weight:600;">Shop →</a>
+      </div>
+      <nav aria-label="Footer-Navigation" style="display:flex;gap:1.5rem;align-items:center;flex-wrap:wrap;">
+        <a href="impressum.html" class="hover-ul" style="color:#6B6B6B;font-size:0.8rem;text-decoration:none;">Impressum</a>
+        <span style="color:#CCCCCC;font-size:0.8rem;">© 2026 artistfreestyle</span>
+      </nav>
+    </div>
+  </footer>
+
+
+  <script>
+    function toggleMenu() { var menu=document.getElementById('mobile-menu'),open=document.getElementById('icon-open'),close=document.getElementById('icon-close'),toggle=document.getElementById('menu-toggle'); if(menu.classList.contains('open')){menu.classList.remove('open');menu.setAttribute('aria-hidden','true');open.style.display='';close.style.display='none';toggle.setAttribute('aria-label','Menü öffnen');document.body.style.overflow='';}else{menu.classList.add('open');menu.setAttribute('aria-hidden','false');open.style.display='none';close.style.display='';toggle.setAttribute('aria-label','Menü schließen');document.body.style.overflow='hidden';} }
+    function closeMenu() { var menu=document.getElementById('mobile-menu'),open=document.getElementById('icon-open'),close=document.getElementById('icon-close'),toggle=document.getElementById('menu-toggle'); menu.classList.remove('open');menu.setAttribute('aria-hidden','true');open.style.display='';close.style.display='none';toggle.setAttribute('aria-label','Menü öffnen');document.body.style.overflow=''; }
+  </script>
+  <script>
+    var ro=new IntersectionObserver(function(e){e.forEach(function(e){if(e.isIntersecting){e.target.classList.add('visible');ro.unobserve(e.target);}});},{threshold:0.1,rootMargin:'0px 0px -40px 0px'});
+    document.querySelectorAll('.reveal').forEach(function(el){ro.observe(el);});
+  </script>
+  <script>
+    (function(){var pill=document.getElementById('nav-pill');function u(){if(window.scrollY>60){pill.style.padding='.65rem 1rem .65rem 1.5rem';pill.style.background='rgba(255,255,255,0.97)';pill.style.boxShadow='0 2px 20px rgba(0,0,0,0.09)';}else{pill.style.padding='1.1rem 1.25rem 1.1rem 1.75rem';pill.style.background='rgba(255,255,255,0.78)';pill.style.boxShadow='0 4px 28px rgba(0,0,0,0.07)';}}window.addEventListener('scroll',u,{passive:true});u();})();
+  </script>
+  <script>
+    var ig=document.getElementById('info-grid');function uig(){ig.style.gridTemplateColumns=window.innerWidth<640?'1fr':'repeat(3,1fr)';}window.addEventListener('resize',uig,{passive:true});uig();
+  </script>
+
+</body>
+</html>

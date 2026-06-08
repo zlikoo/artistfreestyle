@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Impressum — artistfreestyle</title>
+  <meta name="robots" content="noindex, follow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400;1,600&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = { theme: { extend: { colors: { ink:'#0D0D0D', mid:'#6B6B6B', subtle:'#F4F4F4', edge:'#E8E8E8', accent:'#E8320A' }, fontFamily: { display:['Cormorant Garamond','Georgia','serif'], sans:['DM Sans','system-ui','sans-serif'] } } } }
+  </script>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { background: #fff; color: #0D0D0D; font-family: 'DM Sans', system-ui, sans-serif; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+    .font-display { font-family: 'Cormorant Garamond', Georgia, serif; }
+    .label-eyebrow { font-size: 0.7rem; letter-spacing: 0.18em; text-transform: uppercase; font-weight: 500; color: #6B6B6B; }
+    .nav-pill { background: rgba(255,255,255,0.78); backdrop-filter: blur(24px) saturate(180%); -webkit-backdrop-filter: blur(24px) saturate(180%); border: 1px solid rgba(0,0,0,0.07); box-shadow: 0 4px 28px rgba(0,0,0,0.07); transition: padding 0.4s ease, background 0.4s ease, box-shadow 0.4s ease; }
+    .nav-link { color: #6B6B6B; text-decoration: none; white-space: nowrap; padding: 0.4rem 0.85rem; border-radius: 9999px; font-size: 0.85rem; transition: color 0.22s ease, background 0.22s ease; }
+    .nav-link:hover { color: #0D0D0D; background: rgba(0,0,0,0.05); }
+    .btn-accent { display: inline-flex; align-items: center; justify-content: center; background: #E8320A; color: #fff !important; font-weight: 600; border-radius: 9999px; white-space: nowrap; cursor: pointer; border: none; text-decoration: none !important; font-family: 'DM Sans', system-ui, sans-serif; letter-spacing: 0.02em; box-shadow: 0 2px 16px rgba(232,50,10,0.28); transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease; }
+    .btn-accent:hover { background: #C42A07; transform: translateY(-1.5px); box-shadow: 0 6px 24px rgba(232,50,10,0.42); }
+    .nav-cta-desktop { display: none; }
+    #mobile-menu { position: fixed; inset: 0; z-index: 49; background: #fff; display: flex; flex-direction: column; justify-content: center; padding: 5rem 2.5rem 3rem; opacity: 0; pointer-events: none; transition: opacity 0.35s ease, transform 0.35s ease; transform: translateY(-8px); }
+    #mobile-menu.open { opacity: 1; pointer-events: auto; transform: translateY(0); }
+    @media (min-width: 768px) { .nav-cta-desktop { display: inline-flex !important; } #menu-toggle { display: none !important; } #mobile-menu { display: none !important; } }
+    .mob-link { display: flex; align-items: baseline; gap: 1rem; color: #0D0D0D; text-decoration: none; font-family: 'Cormorant Garamond', Georgia, serif; font-size: clamp(2.4rem, 9.5vw, 3.8rem); font-weight: 600; line-height: 1; padding: 0.75rem 0; border-bottom: 1px solid #E8E8E8; transition: color 0.2s ease; }
+    .mob-link .num { font-size: 0.7rem; color: #E8320A; font-family: 'DM Sans', sans-serif; font-weight: 700; letter-spacing: 0.18em; flex-shrink: 0; align-self: center; }
+    .mob-link:hover { color: #E8320A; }
+    .hover-ul { position: relative; display: inline-block; }
+    .hover-ul::after { content: ''; position: absolute; bottom: -2px; left: 0; width: 0; height: 1px; background: #E8320A; transition: width 0.3s ease; }
+    .hover-ul:hover::after { width: 100%; }
+    .legal-section { margin-bottom: 3rem; }
+    .legal-section h2 { font-family: 'Cormorant Garamond', Georgia, serif; font-size: 1.5rem; font-weight: 600; margin-bottom: 1rem; }
+    .legal-section h3 { font-size: 0.85rem; font-weight: 600; margin-bottom: 0.5rem; margin-top: 1.25rem; }
+    .legal-section p, .legal-section address { font-size: 0.9rem; line-height: 1.72; color: #6B6B6B; font-style: normal; }
+    .legal-section a { color: #E8320A; text-decoration: none; }
+    .legal-section a:hover { text-decoration: underline; }
+    a:focus-visible, button:focus-visible { outline: 2px solid #E8320A; outline-offset: 3px; border-radius: 4px; }
+  </style>
+</head>
+<body>
+
+  <!-- ═══ NAV ═══ -->
+  <nav aria-label="Hauptnavigation" style="position:fixed;top:16px;left:50%;transform:translateX(-50%);z-index:50;width:calc(100% - 32px);max-width:980px;">
+    <div class="nav-pill rounded-full flex items-center justify-between gap-3" id="nav-pill" style="padding:1.1rem 1.25rem 1.1rem 1.75rem;">
+      <a href="index.html" style="font-family:'Cormorant Garamond',Georgia,serif;font-size:1.15rem;font-weight:600;text-decoration:none;letter-spacing:-0.02em;color:#0D0D0D;flex-shrink:0;">artist<span style="color:#E8320A;">freestyle</span></a>
+      <div class="hidden md:flex items-center" style="gap:0.2rem;">
+        <a href="muetzen.html" class="nav-link">Mützen</a>
+        <a href="taschen.html" class="nav-link">Taschen</a>
+        <a href="caps.html"    class="nav-link">Caps</a>
+        <a href="about.html"   class="nav-link">Über uns</a>
+      </div>
+      <div style="display:flex;align-items:center;gap:0.75rem;">
+        <a href="https://www.artistfreestyle-hats-bags-caps.com/" target="_blank" rel="noopener noreferrer" class="btn-accent nav-cta-desktop" style="padding:0.52rem 1.25rem;font-size:0.8rem;">Shop besuchen</a>
+        <button id="menu-toggle" onclick="toggleMenu()" aria-label="Menü öffnen" style="background:none;border:none;color:#0D0D0D;cursor:pointer;padding:0.25rem;display:flex;align-items:center;justify-content:center;">
+          <svg id="icon-open" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"><line x1="3" y1="7" x2="21" y2="7"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="17" x2="21" y2="17"/></svg>
+          <svg id="icon-close" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" style="display:none"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <div id="mobile-menu" aria-hidden="true">
+    <a href="muetzen.html" class="mob-link" onclick="closeMenu()"><span class="num">01</span>Mützen</a>
+    <a href="taschen.html" class="mob-link" onclick="closeMenu()"><span class="num">02</span>Taschen</a>
+    <a href="caps.html"    class="mob-link" onclick="closeMenu()"><span class="num">03</span>Caps</a>
+    <a href="about.html"   class="mob-link" onclick="closeMenu()"><span class="num">04</span>Über uns</a>
+    <a href="impressum.html" class="mob-link" onclick="closeMenu()"><span class="num">05</span>Impressum</a>
+    <div style="margin-top:2.5rem;"><a href="https://www.artistfreestyle-hats-bags-caps.com/" target="_blank" rel="noopener noreferrer" class="btn-accent" style="padding:1rem 2.5rem;font-size:1rem;">Shop besuchen</a></div>
+  </div>
+
+
+  <!-- ═══ PAGE HEADER ═══ -->
+  <header style="padding:9rem 1.5rem 4rem;max-width:820px;margin:0 auto;border-bottom:1px solid #E8E8E8;">
+    <p class="label-eyebrow" style="margin-bottom:1.25rem;">Rechtliches</p>
+    <h1 style="font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(3rem,8vw,6rem);font-weight:300;line-height:0.9;letter-spacing:-0.03em;">
+      Impressum
+    </h1>
+  </header>
+
+
+  <!-- ═══ LEGAL CONTENT ═══ -->
+  <main style="padding:4rem 1.5rem 6rem;max-width:820px;margin:0 auto;">
+
+    <div class="legal-section">
+      <h2>Angaben gemäß § 5 TMG</h2>
+      <address>
+        <strong style="color:#0D0D0D;">artistfreestyle</strong><br>
+        Ela [Nachname] &amp; Jürgen [Nachname]<br>
+        [Straße und Hausnummer]<br>
+        [PLZ] [Stadt]<br>
+        Deutschland
+      </address>
+    </div>
+
+    <div class="legal-section" style="border-top:1px solid #E8E8E8;padding-top:3rem;">
+      <h2>Kontakt</h2>
+      <p>
+        E-Mail: <a href="mailto:[email@artistfreestyle.de]">[email@artistfreestyle.de]</a><br>
+        Instagram: <a href="https://www.instagram.com/artist.freestyle/" target="_blank" rel="noopener noreferrer">@artist.freestyle</a>
+      </p>
+    </div>
+
+    <div class="legal-section" style="border-top:1px solid #E8E8E8;padding-top:3rem;">
+      <h2>EU-Streitschlichtung</h2>
+      <p>
+        Die Europäische Kommission stellt eine Plattform zur Online-Streitbeilegung (OS) bereit:
+        <a href="https://ec.europa.eu/consumers/odr/" target="_blank" rel="noopener noreferrer">
+          https://ec.europa.eu/consumers/odr/
+        </a><br>
+        Unsere E-Mail-Adresse finden Sie oben im Impressum.
+      </p>
+      <p style="margin-top:0.75rem;">
+        Wir sind nicht bereit oder verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.
+      </p>
+    </div>
+
+    <div class="legal-section" style="border-top:1px solid #E8E8E8;padding-top:3rem;">
+      <h2>Haftung für Inhalte</h2>
+      <p>
+        Als Diensteanbieter sind wir gemäß § 7 Abs. 1 TMG für eigene Inhalte auf diesen Seiten nach den allgemeinen Gesetzen verantwortlich. Nach §§ 8 bis 10 TMG sind wir als Diensteanbieter jedoch nicht verpflichtet, übermittelte oder gespeicherte fremde Informationen zu überwachen oder nach Umständen zu forschen, die auf eine rechtswidrige Tätigkeit hinweisen.
+      </p>
+      <p style="margin-top:0.75rem;">
+        Verpflichtungen zur Entfernung oder Sperrung der Nutzung von Informationen nach den allgemeinen Gesetzen bleiben hiervon unberührt. Eine diesbezügliche Haftung ist jedoch erst ab dem Zeitpunkt der Kenntnis einer konkreten Rechtsverletzung möglich. Bei Bekanntwerden von entsprechenden Rechtsverletzungen werden wir diese Inhalte umgehend entfernen.
+      </p>
+    </div>
+
+    <div class="legal-section" style="border-top:1px solid #E8E8E8;padding-top:3rem;">
+      <h2>Haftung für Links</h2>
+      <p>
+        Unser Angebot enthält Links zu externen Websites Dritter, auf deren Inhalte wir keinen Einfluss haben. Deshalb können wir für diese fremden Inhalte auch keine Gewähr übernehmen. Für die Inhalte der verlinkten Seiten ist stets der jeweilige Anbieter oder Betreiber der Seiten verantwortlich.
+      </p>
+      <p style="margin-top:0.75rem;">
+        Die verlinkten Seiten wurden zum Zeitpunkt der Verlinkung auf mögliche Rechtsverstöße überprüft. Rechtswidrige Inhalte waren zum Zeitpunkt der Verlinkung nicht erkennbar. Eine permanente inhaltliche Kontrolle der verlinkten Seiten ist jedoch ohne konkrete Anhaltspunkte einer Rechtsverletzung nicht zumutbar. Bei Bekanntwerden von Rechtsverletzungen werden wir derartige Links umgehend entfernen.
+      </p>
+    </div>
+
+    <div class="legal-section" style="border-top:1px solid #E8E8E8;padding-top:3rem;">
+      <h2>Urheberrecht</h2>
+      <p>
+        Die durch die Seitenbetreiber erstellten Inhalte und Werke auf diesen Seiten unterliegen dem deutschen Urheberrecht. Die Vervielfältigung, Bearbeitung, Verbreitung und jede Art der Verwertung außerhalb der Grenzen des Urheberrechtes bedürfen der schriftlichen Zustimmung des jeweiligen Autors bzw. Erstellers.
+      </p>
+      <p style="margin-top:0.75rem;">
+        Alle auf dieser Website gezeigten Kunstwerke sind urheberrechtlich geschützt und Eigentum von Ela und Jürgen (artistfreestyle). Eine Vervielfältigung, auch auszugsweise, ist ohne ausdrückliche schriftliche Genehmigung nicht gestattet.
+      </p>
+      <p style="margin-top:0.75rem;">
+        Soweit die Inhalte auf dieser Seite nicht vom Betreiber erstellt wurden, werden die Urheberrechte Dritter beachtet. Insbesondere werden Inhalte Dritter als solche gekennzeichnet. Sollten Sie trotzdem auf eine Urheberrechtsverletzung aufmerksam werden, bitten wir um einen entsprechenden Hinweis. Bei Bekanntwerden von Rechtsverletzungen werden wir derartige Inhalte umgehend entfernen.
+      </p>
+    </div>
+
+    <div class="legal-section" style="border-top:1px solid #E8E8E8;padding-top:3rem;">
+      <h2>Bildnachweise</h2>
+      <p>
+        Die auf dieser Website verwendeten Platzhalterbilder stammen von <a href="https://unsplash.com" target="_blank" rel="noopener noreferrer">Unsplash</a> und werden im Rahmen der Unsplash-Lizenz verwendet. Alle Original-Kunstwerke sind Eigentum von artistfreestyle.
+      </p>
+    </div>
+
+  </main>
+
+
+  <!-- ═══ FOOTER ═══ -->
+  <footer style="padding:3rem 1.5rem;border-top:1px solid #E8E8E8;">
+    <div style="max-width:1320px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1.5rem;">
+      <a href="index.html" style="font-family:'Cormorant Garamond',Georgia,serif;font-size:1.1rem;font-weight:600;text-decoration:none;color:#0D0D0D;letter-spacing:-0.02em;">artist<span style="color:#E8320A;">freestyle</span></a>
+      <div style="display:flex;gap:2rem;align-items:center;flex-wrap:wrap;">
+        <a href="https://www.instagram.com/artist.freestyle/" target="_blank" rel="noopener noreferrer" class="hover-ul" style="color:#6B6B6B;font-size:0.85rem;text-decoration:none;">@artist.freestyle</a>
+        <a href="https://www.artistfreestyle-hats-bags-caps.com/" target="_blank" rel="noopener noreferrer" class="hover-ul" style="color:#E8320A;font-size:0.85rem;text-decoration:none;font-weight:600;">Shop →</a>
+      </div>
+      <nav aria-label="Footer-Navigation" style="display:flex;gap:1.5rem;align-items:center;flex-wrap:wrap;">
+        <a href="impressum.html" class="hover-ul" style="color:#6B6B6B;font-size:0.8rem;text-decoration:none;">Impressum</a>
+        <span style="color:#CCCCCC;font-size:0.8rem;">© 2026 artistfreestyle</span>
+      </nav>
+    </div>
+  </footer>
+
+
+  <script>
+    function toggleMenu(){var menu=document.getElementById('mobile-menu'),open=document.getElementById('icon-open'),close=document.getElementById('icon-close'),toggle=document.getElementById('menu-toggle');if(menu.classList.contains('open')){menu.classList.remove('open');menu.setAttribute('aria-hidden','true');open.style.display='';close.style.display='none';toggle.setAttribute('aria-label','Menü öffnen');document.body.style.overflow='';}else{menu.classList.add('open');menu.setAttribute('aria-hidden','false');open.style.display='none';close.style.display='';toggle.setAttribute('aria-label','Menü schließen');document.body.style.overflow='hidden';}}
+    function closeMenu(){var menu=document.getElementById('mobile-menu'),open=document.getElementById('icon-open'),close=document.getElementById('icon-close'),toggle=document.getElementById('menu-toggle');menu.classList.remove('open');menu.setAttribute('aria-hidden','true');open.style.display='';close.style.display='none';toggle.setAttribute('aria-label','Menü öffnen');document.body.style.overflow='';}
+  </script>
+  <script>
+    (function(){var pill=document.getElementById('nav-pill');function u(){if(window.scrollY>60){pill.style.padding='.65rem 1rem .65rem 1.5rem';pill.style.background='rgba(255,255,255,0.97)';pill.style.boxShadow='0 2px 20px rgba(0,0,0,0.09)';}else{pill.style.padding='1.1rem 1.25rem 1.1rem 1.75rem';pill.style.background='rgba(255,255,255,0.78)';pill.style.boxShadow='0 4px 28px rgba(0,0,0,0.07)';}}window.addEventListener('scroll',u,{passive:true});u();})();
+  </script>
+
+</body>
+</html>

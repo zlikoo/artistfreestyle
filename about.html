@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Über uns — artistfreestyle | Ela & Jürgen</title>
+  <meta name="description" content="Ela & Jürgen — das Künstlerduo hinter artistfreestyle. Abstrakte Malerei, internationale Ausstellungen und Kunstmode aus London.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400;1,600&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,700&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = { theme: { extend: { colors: { ink:'#0D0D0D', mid:'#6B6B6B', subtle:'#F4F4F4', edge:'#E8E8E8', accent:'#E8320A' }, fontFamily: { display:['Cormorant Garamond','Georgia','serif'], sans:['DM Sans','system-ui','sans-serif'] } } } }
+  </script>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { background: #fff; color: #0D0D0D; font-family: 'DM Sans', system-ui, sans-serif; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+    .font-display { font-family: 'Cormorant Garamond', Georgia, serif; }
+    .page-title { font-size: clamp(4rem, 11vw, 9rem); line-height: 0.88; letter-spacing: -0.03em; font-family: 'Cormorant Garamond', Georgia, serif; }
+    .section-title { font-size: clamp(2.4rem, 5.5vw, 4rem); line-height: 0.92; letter-spacing: -0.02em; font-family: 'Cormorant Garamond', Georgia, serif; }
+    .label-eyebrow { font-size: 0.7rem; letter-spacing: 0.18em; text-transform: uppercase; font-weight: 500; color: #6B6B6B; }
+    .reveal { opacity: 0; transform: translateY(28px); transition: opacity 0.65s ease, transform 0.65s ease; }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+    .nav-pill { background: rgba(255,255,255,0.78); backdrop-filter: blur(24px) saturate(180%); -webkit-backdrop-filter: blur(24px) saturate(180%); border: 1px solid rgba(0,0,0,0.07); box-shadow: 0 4px 28px rgba(0,0,0,0.07); transition: padding 0.4s ease, background 0.4s ease, box-shadow 0.4s ease; }
+    .nav-link { color: #6B6B6B; text-decoration: none; white-space: nowrap; padding: 0.4rem 0.85rem; border-radius: 9999px; font-size: 0.85rem; transition: color 0.22s ease, background 0.22s ease; }
+    .nav-link:hover { color: #0D0D0D; background: rgba(0,0,0,0.05); }
+    .nav-link-active { color: #E8320A !important; font-weight: 600; }
+    .btn-accent { display: inline-flex; align-items: center; justify-content: center; background: #E8320A; color: #fff !important; font-weight: 600; border-radius: 9999px; white-space: nowrap; cursor: pointer; border: none; text-decoration: none !important; font-family: 'DM Sans', system-ui, sans-serif; letter-spacing: 0.02em; box-shadow: 0 2px 16px rgba(232,50,10,0.28); transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease; }
+    .btn-accent:hover { background: #C42A07; transform: translateY(-1.5px); box-shadow: 0 6px 24px rgba(232,50,10,0.42); }
+    .btn-accent:active { transform: translateY(0.5px); }
+    .btn-ghost { display: inline-flex; align-items: center; justify-content: center; color: #0D0D0D; border: 1.5px solid #0D0D0D; border-radius: 9999px; white-space: nowrap; text-decoration: none; font-family: 'DM Sans', system-ui, sans-serif; font-weight: 500; transition: background 0.2s ease, color 0.2s ease; }
+    .btn-ghost:hover { background: #0D0D0D; color: #fff; }
+    .nav-cta-desktop { display: none; }
+    #mobile-menu { position: fixed; inset: 0; z-index: 49; background: #fff; display: flex; flex-direction: column; justify-content: center; padding: 5rem 2.5rem 3rem; opacity: 0; pointer-events: none; transition: opacity 0.35s ease, transform 0.35s ease; transform: translateY(-8px); }
+    #mobile-menu.open { opacity: 1; pointer-events: auto; transform: translateY(0); }
+    @media (min-width: 768px) { .nav-cta-desktop { display: inline-flex !important; } #menu-toggle { display: none !important; } #mobile-menu { display: none !important; } }
+    .mob-link { display: flex; align-items: baseline; gap: 1rem; color: #0D0D0D; text-decoration: none; font-family: 'Cormorant Garamond', Georgia, serif; font-size: clamp(2.4rem, 9.5vw, 3.8rem); font-weight: 600; line-height: 1; padding: 0.75rem 0; border-bottom: 1px solid #E8E8E8; transition: color 0.2s ease; }
+    .mob-link .num { font-size: 0.7rem; color: #E8320A; font-family: 'DM Sans', sans-serif; font-weight: 700; letter-spacing: 0.18em; flex-shrink: 0; align-self: center; }
+    .mob-link:hover { color: #E8320A; }
+    .chip { display: inline-flex; align-items: center; padding: 0.3rem 0.75rem; border: 1px solid #E8E8E8; border-radius: 9999px; font-size: 0.75rem; color: #6B6B6B; font-family: 'DM Sans', sans-serif; }
+    .exh-row { display: flex; align-items: center; justify-content: space-between; padding: 1.1rem 0; border-bottom: 1px solid #E8E8E8; transition: background 0.2s ease; cursor: default; }
+    .exh-row:hover { background: #F4F4F4; margin: 0 -1.5rem; padding-left: 1.5rem; padding-right: 1.5rem; }
+    .exh-row:hover .exh-city { color: #E8320A; }
+    .exh-city { font-family: 'Cormorant Garamond', Georgia, serif; font-size: clamp(1.4rem, 3.5vw, 2rem); font-weight: 600; transition: color 0.2s ease; }
+    .hover-ul { position: relative; display: inline-block; }
+    .hover-ul::after { content: ''; position: absolute; bottom: -2px; left: 0; width: 0; height: 1px; background: #E8320A; transition: width 0.3s ease; }
+    .hover-ul:hover::after { width: 100%; }
+    #artists-grid { display: grid; grid-template-columns: 1fr 1fr; background: #E8E8E8; gap: 1px; }
+    #process-grid { display: grid; grid-template-columns: repeat(3,1fr); gap: 1px; background: #E8E8E8; }
+    #artworks-strip { display: grid; grid-template-columns: repeat(6,1fr); gap: 1px; background: #E8E8E8; }
+    @media (max-width: 900px) { #artworks-strip { grid-template-columns: repeat(3,1fr); } }
+    @media (max-width: 767px) { #artists-grid { grid-template-columns: 1fr; } #process-grid { grid-template-columns: 1fr; } #artworks-strip { grid-template-columns: repeat(2,1fr); } }
+    a:focus-visible, button:focus-visible { outline: 2px solid #E8320A; outline-offset: 3px; border-radius: 4px; }
+    @media (prefers-reduced-motion: reduce) { .reveal { opacity: 1; transform: none; transition: none; } .btn-accent, .btn-ghost, .exh-row, .hover-ul::after { transition: none; } }
+  </style>
+</head>
+<body>
+
+  <!-- ═══ NAV ═══ -->
+  <nav aria-label="Hauptnavigation" style="position:fixed;top:16px;left:50%;transform:translateX(-50%);z-index:50;width:calc(100% - 32px);max-width:980px;">
+    <div class="nav-pill rounded-full flex items-center justify-between gap-3" id="nav-pill" style="padding:1.1rem 1.25rem 1.1rem 1.75rem;">
+      <a href="index.html" style="font-family:'Cormorant Garamond',Georgia,serif;font-size:1.15rem;font-weight:600;text-decoration:none;letter-spacing:-0.02em;color:#0D0D0D;flex-shrink:0;">artist<span style="color:#E8320A;">freestyle</span></a>
+      <div class="hidden md:flex items-center" style="gap:0.2rem;">
+        <a href="muetzen.html" class="nav-link">Mützen</a>
+        <a href="taschen.html" class="nav-link">Taschen</a>
+        <a href="caps.html"    class="nav-link">Caps</a>
+        <a href="about.html"   class="nav-link nav-link-active">Über uns</a>
+      </div>
+      <div style="display:flex;align-items:center;gap:0.75rem;">
+        <a href="https://www.artistfreestyle-hats-bags-caps.com/" target="_blank" rel="noopener noreferrer" class="btn-accent nav-cta-desktop" style="padding:0.52rem 1.25rem;font-size:0.8rem;">Shop besuchen</a>
+        <button id="menu-toggle" onclick="toggleMenu()" aria-label="Menü öffnen" style="background:none;border:none;color:#0D0D0D;cursor:pointer;padding:0.25rem;display:flex;align-items:center;justify-content:center;">
+          <svg id="icon-open" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round"><line x1="3" y1="7" x2="21" y2="7"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="17" x2="21" y2="17"/></svg>
+          <svg id="icon-close" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" style="display:none"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <div id="mobile-menu" aria-hidden="true">
+    <a href="muetzen.html" class="mob-link" onclick="closeMenu()"><span class="num">01</span>Mützen</a>
+    <a href="taschen.html" class="mob-link" onclick="closeMenu()"><span class="num">02</span>Taschen</a>
+    <a href="caps.html"    class="mob-link" onclick="closeMenu()"><span class="num">03</span>Caps</a>
+    <a href="about.html"   class="mob-link" onclick="closeMenu()"><span class="num">04</span>Über uns</a>
+    <a href="impressum.html" class="mob-link" onclick="closeMenu()"><span class="num">05</span>Impressum</a>
+    <div style="margin-top:2.5rem;"><a href="https://www.artistfreestyle-hats-bags-caps.com/" target="_blank" rel="noopener noreferrer" class="btn-accent" style="padding:1rem 2.5rem;font-size:1rem;">Shop besuchen</a></div>
+  </div>
+
+
+  <!-- ═══ HERO HEADER ═══ -->
+  <header style="padding:9rem 1.5rem 6rem;max-width:1320px;margin:0 auto;border-bottom:1px solid #E8E8E8;">
+    <p class="label-eyebrow" style="margin-bottom:1.75rem;">Über uns — Die Künstler</p>
+    <h1 class="page-title" style="font-weight:300;">
+      Ela &amp;<br>
+      <em style="font-style:italic;font-weight:300;">Jürgen.</em>
+    </h1>
+    <p style="margin-top:2rem;max-width:580px;font-size:1.1rem;line-height:1.75;color:#6B6B6B;">
+      Zwei Künstler, die unterschiedlicher nicht sein könnten — und doch eine gemeinsame Sprache sprechen. Die Symbiose aus abstrakter Farbkomposition und präziser Detailarbeit.
+    </p>
+  </header>
+
+
+  <!-- ═══ ARTIST PROFILES ═══ -->
+  <section style="max-width:1320px;margin:0 auto;">
+    <div id="artists-grid">
+
+      <!-- ELA -->
+      <div style="padding:4rem 2.5rem;background:#fff;" class="reveal">
+        <div style="width:100%;aspect-ratio:3/4;overflow:hidden;border-radius:3px;margin-bottom:2.5rem;">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=600&h=800&fit=crop&q=85&auto=format"
+               alt="Ela — artistfreestyle" loading="lazy"
+               style="width:100%;height:100%;object-fit:cover;display:block;transition:transform 0.7s ease;"
+               onmouseover="this.style.transform='scale(1.04)'" onmouseout="this.style.transform='scale(1)'"
+               onerror="this.src='https://picsum.photos/seed/ela-portrait/600/800'">
+        </div>
+        <p class="label-eyebrow" style="margin-bottom:0.75rem;color:#E8320A;">Die Farbkünstlerin</p>
+        <h2 style="font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(2rem,4vw,2.8rem);font-weight:600;line-height:1.05;margin-bottom:1.5rem;">Ela</h2>
+        <p style="font-size:0.98rem;line-height:1.72;color:#6B6B6B;margin-bottom:1.5rem;">
+          Nach einer sorgfältig getroffenen Farbauswahl setzt Ela diese impulsiv und dynamisch auf einer großen Leinwand (1×1m) in Bewegung. Mal in zarten Kombinationen, oft mit komplementären Farben — immer mit subtiler Tiefenwirkung, die noch genügend Raum für Details lässt.
+        </p>
+        <p style="font-size:0.98rem;line-height:1.72;color:#6B6B6B;margin-bottom:2rem;">
+          Ihre Kompositionen sind die Grundlage jedes Werkes — Energie, Farbe und Emotion auf der Leinwand.
+        </p>
+        <div style="display:flex;flex-wrap:wrap;gap:0.5rem;">
+          <span class="chip">Farbkomposition</span>
+          <span class="chip">Großformat</span>
+          <span class="chip">Abstrakt</span>
+          <span class="chip">Acryl &amp; Aquarell</span>
+        </div>
+      </div>
+
+      <!-- JÜRGEN -->
+      <div style="padding:4rem 2.5rem;background:#fff;" class="reveal">
+        <div style="width:100%;aspect-ratio:3/4;overflow:hidden;border-radius:3px;margin-bottom:2.5rem;">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=600&h=800&fit=crop&q=85&auto=format"
+               alt="Jürgen — artistfreestyle" loading="lazy"
+               style="width:100%;height:100%;object-fit:cover;display:block;transition:transform 0.7s ease;"
+               onmouseover="this.style.transform='scale(1.04)'" onmouseout="this.style.transform='scale(1)'"
+               onerror="this.src='https://picsum.photos/seed/juergen-portrait/600/800'">
+        </div>
+        <p class="label-eyebrow" style="margin-bottom:0.75rem;color:#E8320A;">Der Detailmeister</p>
+        <h2 style="font-family:'Cormorant Garamond',Georgia,serif;font-size:clamp(2rem,4vw,2.8rem);font-weight:600;line-height:1.05;margin-bottom:1.5rem;">Jürgen</h2>
+        <p style="font-size:0.98rem;line-height:1.72;color:#6B6B6B;margin-bottom:1.5rem;">
+          Mit einem kleinen Pinsel arbeitet Jürgen die Details heraus, die Elas Farben zum Leben erwecken. Seine Präzision entführt den Betrachter in eine Welt voller Fantasie und Magie — Strich für Strich, Detail für Detail.
+        </p>
+        <p style="font-size:0.98rem;line-height:1.72;color:#6B6B6B;margin-bottom:2rem;">
+          Präzision trifft abstrakte Farbkomposition. Das Ergebnis: Kunstwerke, die in internationalen Ausstellungen zu sehen sind.
+        </p>
+        <div style="display:flex;flex-wrap:wrap;gap:0.5rem;">
+          <span class="chip">Feinarbeit</span>
+          <span class="chip">Pinseldetail</span>
+          <span class="chip">Komposition</span>
+          <span class="chip">Präzision</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- ═══ PROCESS ═══ -->
+  <section style="padding:7rem 1.5rem;border-top:1px solid #E8E8E8;">
+    <div style="max-width:1320px;margin:0 auto;">
+      <p class="label-eyebrow reveal" style="margin-bottom:1.5rem;">Wie ein Werk entsteht</p>
+      <h2 class="section-title reveal" style="font-weight:300;margin-bottom:4rem;">Der Prozess</h2>
+      <div id="process-grid">
+        <div style="padding:2.5rem;background:#fff;border:1px solid #E8E8E8;" class="reveal">
+          <p style="font-size:0.7rem;letter-spacing:0.18em;text-transform:uppercase;font-weight:700;color:#E8320A;margin-bottom:1.25rem;">01</p>
+          <h3 style="font-family:'Cormorant Garamond',Georgia,serif;font-size:1.6rem;font-weight:600;margin-bottom:1rem;line-height:1.1;">Ela legt die Grundlage</h3>
+          <p style="font-size:0.9rem;line-height:1.7;color:#6B6B6B;">Nach sorgfältiger Farbauswahl bringt Ela ihre Komposition impulsiv und dynamisch auf die große Leinwand. Tiefe, Energie und Farbraum entstehen in einem einzigen kreativen Akt.</p>
+        </div>
+        <div style="padding:2.5rem;background:#fff;border:1px solid #E8E8E8;" class="reveal">
+          <p style="font-size:0.7rem;letter-spacing:0.18em;text-transform:uppercase;font-weight:700;color:#E8320A;margin-bottom:1.25rem;">02</p>
+          <h3 style="font-family:'Cormorant Garamond',Georgia,serif;font-size:1.6rem;font-weight:600;margin-bottom:1rem;line-height:1.1;">Jürgen bringt das Detail</h3>
+          <p style="font-size:0.9rem;line-height:1.7;color:#6B6B6B;">Mit einem kleinen Pinsel fügt Jürgen präzise Details hinzu — Strukturen, Formen und Geschichten, die in Elas Farben verborgen lagen. Realität trifft Abstraktion.</p>
+        </div>
+        <div style="padding:2.5rem;background:#fff;border:1px solid #E8E8E8;" class="reveal">
+          <p style="font-size:0.7rem;letter-spacing:0.18em;text-transform:uppercase;font-weight:700;color:#E8320A;margin-bottom:1.25rem;">03</p>
+          <h3 style="font-family:'Cormorant Garamond',Georgia,serif;font-size:1.6rem;font-weight:600;margin-bottom:1rem;line-height:1.1;">Das Werk entsteht</h3>
+          <p style="font-size:0.9rem;line-height:1.7;color:#6B6B6B;">Das fertige Kunstwerk verbindet zwei Welten zu einer: expressiv und präzise, abstrakt und erzählerisch. Bereit für internationale Ausstellungen — und für dich.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══ EXHIBITIONS ═══ -->
+  <section style="padding:7rem 1.5rem;background:#F4F4F4;border-top:1px solid #E8E8E8;">
+    <div style="max-width:1320px;margin:0 auto;">
+      <p class="label-eyebrow reveal" style="margin-bottom:1.5rem;">International</p>
+      <h2 class="section-title reveal" style="font-weight:300;margin-bottom:4rem;">Ausstellungen</h2>
+
+      <div class="reveal">
+        <div class="exh-row" style="border-top:1px solid #E8E8E8;">
+          <div style="display:flex;align-items:baseline;gap:2rem;flex-wrap:wrap;">
+            <span class="exh-city">New York</span>
+            <span style="font-size:0.78rem;color:#6B6B6B;letter-spacing:0.05em;">USA</span>
+          </div>
+          <span style="font-size:0.78rem;color:#6B6B6B;font-family:'DM Sans',sans-serif;white-space:nowrap;">Internationale Kunstmesse</span>
+        </div>
+        <div class="exh-row">
+          <div style="display:flex;align-items:baseline;gap:2rem;flex-wrap:wrap;">
+            <span class="exh-city">Paris</span>
+            <span style="font-size:0.78rem;color:#6B6B6B;letter-spacing:0.05em;">Frankreich</span>
+          </div>
+          <span style="font-size:0.78rem;color:#6B6B6B;font-family:'DM Sans',sans-serif;white-space:nowrap;">Galerie Exhibition</span>
+        </div>
+        <div class="exh-row">
+          <div style="display:flex;align-items:baseline;gap:2rem;flex-wrap:wrap;">
+            <span class="exh-city">Rom</span>
+            <span style="font-size:0.78rem;color:#6B6B6B;letter-spacing:0.05em;">Italien</span>
+          </div>
+          <span style="font-size:0.78rem;color:#6B6B6B;font-family:'DM Sans',sans-serif;white-space:nowrap;">Internationale Kunstausstellung</span>
+        </div>
+        <div class="exh-row">
+          <div style="display:flex;align-items:baseline;gap:2rem;flex-wrap:wrap;">
+            <span class="exh-city">Madrid</span>
+            <span style="font-size:0.78rem;color:#6B6B6B;letter-spacing:0.05em;">Spanien</span>
+          </div>
+          <span style="font-size:0.78rem;color:#6B6B6B;font-family:'DM Sans',sans-serif;white-space:nowrap;">Kunst &amp; Design Messe</span>
+        </div>
+        <div class="exh-row">
+          <div style="display:flex;align-items:baseline;gap:2rem;flex-wrap:wrap;">
+            <span class="exh-city">Monte Carlo</span>
+            <span style="font-size:0.78rem;color:#6B6B6B;letter-spacing:0.05em;">Monaco</span>
+          </div>
+          <span style="font-size:0.78rem;color:#6B6B6B;font-family:'DM Sans',sans-serif;white-space:nowrap;">Luxuskunst-Ausstellung</span>
+        </div>
+        <div class="exh-row">
+          <div style="display:flex;align-items:baseline;gap:2rem;flex-wrap:wrap;">
+            <span class="exh-city">Luxemburg</span>
+            <span style="font-size:0.78rem;color:#6B6B6B;letter-spacing:0.05em;">Luxemburg</span>
+          </div>
+          <span style="font-size:0.78rem;color:#6B6B6B;font-family:'DM Sans',sans-serif;white-space:nowrap;">Europäische Galerie</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══ ARTWORK STRIP ═══ -->
+  <section style="border-top:1px solid #E8E8E8;">
+    <div id="artworks-strip">
+      <div style="overflow:hidden;aspect-ratio:1/1;background:#F4F4F4;">
+        <img src="https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?w=400&h=400&fit=crop&q=85&auto=format" alt="Kunstwerk — artistfreestyle" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;transition:transform 0.65s ease;" onmouseover="this.style.transform='scale(1.06)'" onmouseout="this.style.transform='scale(1)'" onerror="this.src='https://picsum.photos/seed/strip1/400/400'">
+      </div>
+      <div style="overflow:hidden;aspect-ratio:1/1;background:#F4F4F4;">
+        <img src="https://images.unsplash.com/photo-1541961017774-22349e4a1262?w=400&h=400&fit=crop&q=85&auto=format" alt="Kunstwerk — artistfreestyle" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;transition:transform 0.65s ease;" onmouseover="this.style.transform='scale(1.06)'" onmouseout="this.style.transform='scale(1)'" onerror="this.src='https://picsum.photos/seed/strip2/400/400'">
+      </div>
+      <div style="overflow:hidden;aspect-ratio:1/1;background:#F4F4F4;">
+        <img src="https://images.unsplash.com/photo-1547826039-bdbebb989f68?w=400&h=400&fit=crop&q=85&auto=format" alt="Kunstwerk — artistfreestyle" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;transition:transform 0.65s ease;" onmouseover="this.style.transform='scale(1.06)'" onmouseout="this.style.transform='scale(1)'" onerror="this.src='https://picsum.photos/seed/strip3/400/400'">
+      </div>
+      <div style="overflow:hidden;aspect-ratio:1/1;background:#F4F4F4;">
+        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&h=400&fit=crop&q=85&auto=format" alt="Kunstwerk — artistfreestyle" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;transition:transform 0.65s ease;" onmouseover="this.style.transform='scale(1.06)'" onmouseout="this.style.transform='scale(1)'" onerror="this.src='https://picsum.photos/seed/strip4/400/400'">
+      </div>
+      <div style="overflow:hidden;aspect-ratio:1/1;background:#F4F4F4;">
+        <img src="https://images.unsplash.com/photo-1578301978693-85fa9c0320b9?w=400&h=400&fit=crop&q=85&auto=format" alt="Kunstwerk — artistfreestyle" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;transition:transform 0.65s ease;" onmouseover="this.style.transform='scale(1.06)'" onmouseout="this.style.transform='scale(1)'" onerror="this.src='https://picsum.photos/seed/strip5/400/400'">
+      </div>
+      <div style="overflow:hidden;aspect-ratio:1/1;background:#F4F4F4;">
+        <img src="https://images.unsplash.com/photo-1531913764164-f85c52e6e654?w=400&h=400&fit=crop&q=85&auto=format" alt="Kunstwerk — artistfreestyle" loading="lazy" style="width:100%;height:100%;object-fit:cover;display:block;transition:transform 0.65s ease;" onmouseover="this.style.transform='scale(1.06)'" onmouseout="this.style.transform='scale(1)'" onerror="this.src='https://picsum.photos/seed/strip6/400/400'">
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══ INSTAGRAM CTA ═══ -->
+  <section style="padding:8rem 1.5rem;text-align:center;border-top:1px solid #E8E8E8;">
+    <p class="label-eyebrow reveal" style="margin-bottom:1.5rem;">Folge uns</p>
+    <a href="https://www.instagram.com/artist.freestyle/" target="_blank" rel="noopener noreferrer"
+       class="reveal" style="display:inline-block;text-decoration:none;">
+      <span style="font-family:'Cormorant Garamond',Georgia,serif;
+                   font-size:clamp(2.8rem,9vw,7rem);font-weight:300;
+                   color:#0D0D0D;line-height:0.9;
+                   border-bottom:2px solid #E8320A;
+                   transition:color 0.2s ease;"
+            onmouseover="this.style.color='#E8320A'"
+            onmouseout="this.style.color='#0D0D0D'">
+        @artist.freestyle
+      </span>
+    </a>
+    <p style="margin-top:2rem;font-size:0.9rem;color:#6B6B6B;" class="reveal">
+      Neue Werke, Behind-the-Scenes und Ausstellungs-Updates auf Instagram.
+    </p>
+  </section>
+
+
+  <!-- ═══ FOOTER ═══ -->
+  <footer style="padding:3rem 1.5rem;border-top:1px solid #E8E8E8;">
+    <div style="max-width:1320px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1.5rem;">
+      <a href="index.html" style="font-family:'Cormorant Garamond',Georgia,serif;font-size:1.1rem;font-weight:600;text-decoration:none;color:#0D0D0D;letter-spacing:-0.02em;">artist<span style="color:#E8320A;">freestyle</span></a>
+      <div style="display:flex;gap:2rem;align-items:center;flex-wrap:wrap;">
+        <a href="https://www.instagram.com/artist.freestyle/" target="_blank" rel="noopener noreferrer" class="hover-ul" style="color:#6B6B6B;font-size:0.85rem;text-decoration:none;">@artist.freestyle</a>
+        <a href="https://www.artistfreestyle-hats-bags-caps.com/" target="_blank" rel="noopener noreferrer" class="hover-ul" style="color:#E8320A;font-size:0.85rem;text-decoration:none;font-weight:600;">Shop →</a>
+      </div>
+      <nav aria-label="Footer-Navigation" style="display:flex;gap:1.5rem;align-items:center;flex-wrap:wrap;">
+        <a href="impressum.html" class="hover-ul" style="color:#6B6B6B;font-size:0.8rem;text-decoration:none;">Impressum</a>
+        <span style="color:#CCCCCC;font-size:0.8rem;">© 2026 artistfreestyle</span>
+      </nav>
+    </div>
+  </footer>
+
+
+  <script>
+    function toggleMenu(){var menu=document.getElementById('mobile-menu'),open=document.getElementById('icon-open'),close=document.getElementById('icon-close'),toggle=document.getElementById('menu-toggle');if(menu.classList.contains('open')){menu.classList.remove('open');menu.setAttribute('aria-hidden','true');open.style.display='';close.style.display='none';toggle.setAttribute('aria-label','Menü öffnen');document.body.style.overflow='';}else{menu.classList.add('open');menu.setAttribute('aria-hidden','false');open.style.display='none';close.style.display='';toggle.setAttribute('aria-label','Menü schließen');document.body.style.overflow='hidden';}}
+    function closeMenu(){var menu=document.getElementById('mobile-menu'),open=document.getElementById('icon-open'),close=document.getElementById('icon-close'),toggle=document.getElementById('menu-toggle');menu.classList.remove('open');menu.setAttribute('aria-hidden','true');open.style.display='';close.style.display='none';toggle.setAttribute('aria-label','Menü öffnen');document.body.style.overflow='';}
+  </script>
+  <script>
+    var ro=new IntersectionObserver(function(e){e.forEach(function(e){if(e.isIntersecting){e.target.classList.add('visible');ro.unobserve(e.target);}});},{threshold:0.1,rootMargin:'0px 0px -40px 0px'});
+    document.querySelectorAll('.reveal').forEach(function(el){ro.observe(el);});
+  </script>
+  <script>
+    (function(){var pill=document.getElementById('nav-pill');function u(){if(window.scrollY>60){pill.style.padding='.65rem 1rem .65rem 1.5rem';pill.style.background='rgba(255,255,255,0.97)';pill.style.boxShadow='0 2px 20px rgba(0,0,0,0.09)';}else{pill.style.padding='1.1rem 1.25rem 1.1rem 1.75rem';pill.style.background='rgba(255,255,255,0.78)';pill.style.boxShadow='0 4px 28px rgba(0,0,0,0.07)';}}window.addEventListener('scroll',u,{passive:true});u();})();
+  </script>
+
+</body>
+</html>
